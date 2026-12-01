@@ -1,17 +1,25 @@
 {
-  "id": "./",
-  "name": "Chronos Dealers",
-  "short_name": "Chronos",
-  "description": "Haute horlogerie and rare mechanical timepieces across Geneva, London, and Nairobi",
-  "start_url": "./index.html",
+  "name": "Chronos Dealers — Haute Horlogerie",
+  "short_name": "Chronos Vault",
+  "description": "Private vault for museum-grade mechanical timepieces with NAIROlab AI Text-to-SQL concierge.",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "orientation": "portrait",
+  "orientation": "portrait-primary",
   "background_color": "#0B0B0C",
   "theme_color": "#0B0B0C",
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
   ]
 }
